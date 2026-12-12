@@ -6,6 +6,12 @@ import {
   ArrowLeftIcon,
   LayersIcon,
   PlusIcon,
+  StarIcon,
+  HeartIcon,
+  MinusIcon,
+  DashboardIcon,
+  GearIcon,
+  ExitIcon,
 } from "@radix-ui/react-icons"
 
 export type IconProps = React.HTMLAttributes<SVGElement>
@@ -35,4 +41,10 @@ export const Icons = {
   arrowLeft: ArrowLeftIcon,
   layer: LayersIcon,
   plus: PlusIcon,
+  star: StarIcon,
+  heart: HeartIcon,
+  minus: MinusIcon,
+  dashboard: DashboardIcon,
+  gear: GearIcon,
+  exit: ExitIcon,
 }

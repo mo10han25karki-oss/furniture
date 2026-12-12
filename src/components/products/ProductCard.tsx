@@ -11,15 +11,15 @@ import {
   CardTitle,
 } from "@/components/ui/card"
 import type { Product } from "@/types"
-import { FormatPrice } from "@/lib/utils"
+import { FormatPrice, cn } from "@/lib/utils"
 
-interface ProductProps {
+interface ProductProps extends React.HTMLAttributes<HTMLDivElement> {
   product: Product
 }
 
-function ProductCard({ product }: ProductProps) {
+function ProductCard({ product, className }: ProductProps) {
   return (
-    <Card className="w-full overflow-hidden rounded-lg p-0">
+    <Card className={cn("w-full overflow-hidden rounded-lg p-0", className)}>
       <Link to={`/products/${product.id}`} aria-label={product.name}>
         <CardHeader className="p-0">
           <AspectRatio ratio={1 / 1} className="bg-muted">

@@ -10,6 +10,8 @@ import BlogRootLayout from "./pages/blogs/BlogRootLayout"
 import ProductRootLayout from "./pages/products/ProductRootLayout"
 import ProductPage from "./pages/products/Product"
 import ProductDetailPage from "./pages/products/ProductDetail"
+import LoginPage from "./pages/auth/Login"
+import RegisterPage from "./pages/auth/Register"
 
 export const router = createBrowserRouter([
   {
@@ -32,9 +34,11 @@ export const router = createBrowserRouter([
         Component: ProductRootLayout,
         children: [
           { index: true, Component: ProductPage },
-          { path: ":postId", Component: ProductDetailPage },
+          { path: ":productId", Component: ProductDetailPage },
         ],
       },
     ],
   },
+  { path: "/login", Component: LoginPage },
+  { path: "/register", Component: RegisterPage },
 ])
