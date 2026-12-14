@@ -4,6 +4,7 @@ import MobileNavigation from "./MobileNavigation"
 import { ModeToggle } from "../mode-toggle"
 import AuthDropDown from "@/components/layouts/AuthDropDown"
 import { User } from "@/data/user"
+import CartSheet from "@/components/layouts/CartSheet"
 
 function Header() {
   return (
@@ -12,6 +13,7 @@ function Header() {
         <MainNavigation items={siteConfig.mainNav} />
         <MobileNavigation items={siteConfig.mainNav} />
         <div className="mr-8 flex flex-1 justify-end space-x-4 lg:mr-0">
+          <CartSheet />
           <ModeToggle />
           <AuthDropDown user={User} />
         </div>
